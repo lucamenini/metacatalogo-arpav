@@ -1,1 +1,0 @@
-Copia di prova (7 dicembre 2026) per un test di lettura da parte degli assistenti; non è una fonte; sarà rimossa. Il file .json è la risposta dell'API sulle boe, riformattata con rientri.
