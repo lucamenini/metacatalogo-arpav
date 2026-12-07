@@ -1,6 +1,6 @@
 # Metacatalogo dei dati ARPAV (Veneto) · ingresso
 
-Versione 0.1.2 sperimentale, 2026-12-07. Copre tre temi: **aria**, **acque di transizione** (con mare e lagune, solo le fonti
+Versione 0.1.3 sperimentale, 2026-12-07. Copre tre temi: **aria**, **acque di transizione** (con mare e lagune, solo le fonti
 via API) e **neve e valanghe**. Per gli altri temi non c'è ancora nulla: vale la regola 6.
 
 ## Che cosa è
@@ -27,6 +27,16 @@ si leggono sempre dalla fonte.
    dato di un altro tipo solo perché è l'unico trovato.
 7. Non riportare nomi di persone né di ditte, anche se compaiono nei file.
 8. Solo richieste GET senza credenziali, con parsimonia (una per volta, filtrate, mai scaricare tutto).
+
+## Se non puoi aprire la fonte
+Alcuni assistenti non riescono ad aprire i server di ARPAV. In quel caso non rispondere a memoria e non usare copie di terzi: dai alla persona un
+collegamento al **lettore**, una pagina senza dati che fa leggere la fonte al browser della persona, e chiedile di incollare qui il testo che produce.
+- Aria (valori orari): `https://lucamenini.github.io/metacatalogo-arpav/lettore.html?t=aria&p=O3&c=500000197,500000203,500000204`
+  (`p` = O3, PM10 o PM2.5; `c` = codici stazione da `tabelle/punti.csv`, da 1 a 6, separati da virgola; esempio: ozono nelle stazioni di Padova).
+- Boe del delta del Po: `https://lucamenini.github.io/metacatalogo-arpav/lettore.html?t=boe&p=10042&c=500031870,500031871,500036100`
+  (`p` = codice parametro; 10042 = ossigeno disciolto).
+Il testo incollato dalla persona è stato letto da lei alla fonte: citare gli indirizzi e l'ora che riporta. Il lettore non copre il bollettino valanghe né i file JSON
+dell'aria: per quelli indicare alla persona l'indirizzo della fonte.
 
 ## Se un indirizzo non risponde
 Gli stessi file sono a due basi: `https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/` e

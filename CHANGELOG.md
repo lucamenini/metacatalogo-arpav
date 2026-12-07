@@ -1,5 +1,8 @@
 # Registro delle modifiche
 
+## 2026-12-07 · v0.1.3
+Aggiunti il lettore (prototipo, `lettore.html`) e la sezione dell'ingresso «Se non puoi aprire la fonte».
+
 ## 2026-12-07 · v0.1.2
 Dopo le prove con un secondo assistente: latitudini testuali scambiate per due boe del delta; `MINIMO` e `MASSIMO` dell'aria; nuova voce A012 (dati fuori
 dal Veneto); nell'ingresso, che fare se un indirizzo non risponde.

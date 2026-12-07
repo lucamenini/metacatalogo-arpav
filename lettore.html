@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lettore dei dati ARPAV · non ufficiale · prototipo</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 42em; margin: 1.5em auto; padding: 0 1em; line-height: 1.45; color: #222; }
+  h1 { font-size: 1.25em; }
+  .avviso { background: #f4f4f4; border-left: 4px solid #888; padding: .6em .9em; font-size: .92em; }
+  pre, textarea { width: 100%; box-sizing: border-box; font-family: ui-monospace, monospace; font-size: .85em; }
+  textarea { height: 22em; }
+  button { font-size: 1em; padding: .5em 1em; margin: .6em .4em .6em 0; }
+  .errore { color: #a00; font-weight: 600; }
+  small { color: #555; }
+</style>
+</head>
+<body>
+<h1>Lettore dei dati ARPAV (prototipo, non ufficiale)</h1>
+<p class="avviso">
+  Questa pagina non contiene dati e non usa nessun server: quando la apri, il <b>tuo browser</b> chiede i valori direttamente
+  a <code>api.arpa.veneto.it</code> (una richiesta GET per stazione, senza credenziali) e li mostra qui sotto. Non è un prodotto di ARPAV
+  e non è approvata da ARPAV. Il testo da copiare riporta indirizzi, ora della lettura e avvertenze: incollalo nella chat con l'assistente.
+</p>
+<p id="stato">Lettura in corso…</p>
+<textarea id="uscita" readonly aria-label="Testo da copiare per l'assistente" hidden></textarea>
+<div id="comandi" hidden>
+  <button id="copia" type="button">Copia il testo</button>
+  <small id="esito"></small>
+</div>
+<p><small>Uso: <code>lettore.html?t=aria&amp;p=O3&amp;c=500000197,500000203</code> (aria: parametro per nome, per esempio O3, PM10, PM2.5) oppure
+<code>lettore.html?t=boe&amp;p=10042&amp;c=500031870</code> (boe del delta: codice parametro; 10042 = ossigeno disciolto).
+Facoltativo: <code>n</code> = quante registrazioni mostrare per stazione (da 1 a 12, predefinito 3).</small></p>
+
+<script>
+'use strict';
+var BASE = 'https://api.arpa.veneto.it/REST/v1/';
+var MAX_CODICI = 6;
+
+function leggiParametri(search) {
+  var p = new URLSearchParams(search);
+  var t = (p.get('t') || '').toLowerCase();
+  var par = p.get('p') || '';
+  var codici = (p.get('c') || '').split(',').map(function (x) { return x.trim(); }).filter(Boolean);
+  var n = parseInt(p.get('n') || '3', 10);
+  if (!(n >= 1)) n = 3;
+  if (n > 12) n = 12;
+  if (t !== 'aria' && t !== 'boe') throw new Error('Parametro t non valido: usare aria o boe.');
+  if (t === 'aria' && !/^[A-Za-z0-9.]{1,12}$/.test(par)) throw new Error('Parametro p non valido per l\'aria (esempio: O3, PM10, PM2.5).');
+  if (t === 'boe' && !/^[0-9]{1,6}$/.test(par)) throw new Error('Parametro p non valido per le boe (codice numerico, esempio 10042).');
+  if (codici.length < 1 || codici.length > MAX_CODICI) throw new Error('Servono da 1 a ' + MAX_CODICI + ' codici stazione in c.');
+  codici.forEach(function (c) { if (!/^[0-9]{6,12}$/.test(c)) throw new Error('Codice stazione non valido: ' + c.slice(0, 20)); });
+  return { t: t, p: par, c: codici, n: n };
+}
+
+function indirizzoValori(q, codice) {
+  if (q.t === 'aria') return BASE + 'aria_valori_orari?codseqst=' + codice + '&parametro=' + encodeURIComponent(q.p);
+  return BASE + 'acqua_boe_dati?codseqst=' + codice + '&cod_parametro=' + q.p;
+}
+var INDIRIZZO_NOMI_BOE = BASE + 'acqua_boe_stazioni_point?attiva=s';
+
+function it(x) {
+  if (x === null || x === undefined || x === '') return 'n.d.';
+  return String(x).replace('.', ',');
+}
+
+function righe(risposta) {
+  var r = risposta && (Array.isArray(risposta) ? risposta : risposta.data);
+  if (!Array.isArray(r)) throw new Error('Risposta senza elenco di dati.');
+  return r;
+}
+
+function formattaStazione(q, codice, risposta, nomi) {
+  var r = righe(risposta).slice().sort(function (a, b) { return String(a.DATA).localeCompare(String(b.DATA)); });
+  var intestazione, nome = nomi && nomi[codice];
+  if (r.length === 0) return (nome ? nome + ' ' : '') + '(codseqst ' + codice + '): nessun record restituito.';
+  var ultimo = r[r.length - 1];
+  if (q.t === 'aria') nome = ultimo.STAZIONE || nome;
+  intestazione = (nome || 'stazione') + ' (codseqst ' + codice + ')';
+  var out = [intestazione];
+  var da = Math.max(0, r.length - q.n);
+  for (var i = r.length - 1; i >= da; i--) {
+    var x = r[i], flag = (x.FLAG !== undefined ? x.FLAG : x.VFLAGGCD);
+    var voce = '- ' + x.DATA + ': media ' + it(x.MEDIA) + ' ' + (x.UDM || '');
+    if (q.t === 'aria') voce += '; minimo ' + it(x.MINIMO) + '; massimo ' + it(x.MASSIMO) + ' (campi del record)';
+    voce += '; flag ' + it(flag);
+    out.push(voce);
+  }
+  var ultime = r.slice(-24).map(function (x) { return Number(x.MEDIA); }).filter(function (v) { return isFinite(v); });
+  if (ultime.length > 1) {
+    out.push('- ultime ' + Math.min(24, r.length) + ' registrazioni: media da ' + it(Math.min.apply(null, ultime)) + ' a ' + it(Math.max.apply(null, ultime)));
+  }
+  return out.join('\n');
+}
+
+function testoFinale(q, indirizzi, blocchi, quando) {
+  var parti = [];
+  parti.push('LETTURA DALLA FONTE ARPAV, eseguita dalla persona nel proprio browser con il lettore non ufficiale del metacatalogo-arpav.');
+  parti.push('Ora della lettura: ' + quando + ' (orologio del browser).');
+  parti.push('Indirizzi letti:\n' + indirizzi.map(function (a) { return '- ' + a; }).join('\n'));
+  parti.push(q.t === 'aria' ? 'Parametro: ' + q.p + ' (valori orari)' : 'Parametro: codice ' + q.p + ' (boe del delta del Po)');
+  parti.push(blocchi.join('\n\n'));
+  var avv = ['Avvertenze: le etichette orarie sono quelle della fonte (fuso non dichiarato);',
+    'il significato del campo flag non è noto: non presentare i valori come validati;',
+    'nessun limite di legge o soglia è stato letto: non giudicare i valori senza una soglia letta alla fonte.'];
+  if (q.t === 'boe') avv.push('Il campo MASSIMO delle boe può risultare negativo e non è riportato.');
+  parti.push(avv.join(' '));
+  return parti.join('\n\n');
+}
+
+function adesso() {
+  var d = new Date(), z = function (n) { return (n < 10 ? '0' : '') + n; };
+  var off = -d.getTimezoneOffset(), s = off >= 0 ? '+' : '-';
+  off = Math.abs(off);
+  return d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate()) + ' ' + z(d.getHours()) + ':' + z(d.getMinutes()) + ':' + z(d.getSeconds()) +
+    ' UTC' + s + z(Math.floor(off / 60)) + ':' + z(off % 60);
+}
+
+function scarica(url) {
+  return fetch(url, { method: 'GET', credentials: 'omit' }).then(function (r) {
+    if (!r.ok) throw new Error('Errore ' + r.status + ' da ' + url);
+    return r.json();
+  });
+}
+
+function esegui(q) {
+  var indirizzi = [];
+  var nomiP = Promise.resolve(null);
+  if (q.t === 'boe') {
+    indirizzi.push(INDIRIZZO_NOMI_BOE);
+    nomiP = scarica(INDIRIZZO_NOMI_BOE).then(function (ris) {
+      var m = {};
+      righe(ris).forEach(function (s) { m[String(s.codseqst)] = s.nome; });
+      return m;
+    });
+  }
+  return nomiP.then(function (nomi) {
+    // una richiesta alla volta, per non caricare il server
+    var blocchi = [];
+    return q.c.reduce(function (catena, codice) {
+      return catena.then(function () {
+        var url = indirizzoValori(q, codice);
+        indirizzi.push(url);
+        return scarica(url).then(function (ris) { blocchi.push(formattaStazione(q, codice, ris, nomi)); });
+      });
+    }, Promise.resolve()).then(function () { return testoFinale(q, indirizzi, blocchi, adesso()); });
+  });
+}
+
+function avvia() {
+  var stato = document.getElementById('stato');
+  var uscita = document.getElementById('uscita');
+  var comandi = document.getElementById('comandi');
+  var q;
+  try { q = leggiParametri(window.location.search); }
+  catch (e) { stato.className = 'errore'; stato.textContent = e.message; return; }
+  esegui(q).then(function (testo) {
+    stato.textContent = 'Lettura riuscita. Copia il testo qui sotto e incollalo nella chat con l\'assistente.';
+    uscita.value = testo; uscita.hidden = false; comandi.hidden = false;
+    document.getElementById('copia').addEventListener('click', function () {
+      var esito = document.getElementById('esito');
+      function ok() { esito.textContent = 'Copiato.'; }
+      function ripiega() { uscita.focus(); uscita.select(); try { document.execCommand('copy'); ok(); } catch (e) { esito.textContent = 'Seleziona il testo e copialo a mano.'; } }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(uscita.value).then(ok, ripiega); else ripiega();
+    });
+  }).catch(function (e) {
+    stato.className = 'errore';
+    stato.textContent = 'Lettura non riuscita: ' + e.message + '. Non copiare nulla; riprova più tardi oppure apri direttamente l\'indirizzo della fonte.';
+  });
+}
+
+if (typeof document !== 'undefined' && document.getElementById && document.getElementById('stato')) avvia();
+</script>
+</body>
+</html>
