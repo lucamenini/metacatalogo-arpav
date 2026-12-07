@@ -36,7 +36,7 @@ verificato_il: 2026-12-07
 - Alle 12:39 (ora italiana) del 2026-12-07 l'ultima `DATA` era 13:00 per due boe di Scardovari e 10:00 per Scardovari S. Giulia: etichette orarie e ritardi cambiano da boa a boa; riportare la `DATA` letta di ciascuna. [visto 2026-12-07]
 - `MASSIMO` è risultato negativo (uguale a `MEDIA` cambiata di segno) nell'ultimo record letto di due boe: non usarlo senza controllo. [visto 2026-12-07]
 
-## Che cosa non dice
+- Per Scardovari Interno e Scardovari Mare le latitudini del testo (N 44°50'39'' e N 44°53'32'') sono scambiate rispetto alla `geometria` (44,892 e 44,844); per Scardovari S. Giulia coincidono. Non è verificato quale delle due sia giusta: dichiarare l'incoerenza prima di indicare la boa «più vicina». [visto 2026-12-07]
 Non dice se i valori sono validati (significato di `VFLAGGCD` non noto) né quali soglie valgano per la pesca o per la vita dei pesci. Copre il delta del Po, non la laguna di Venezia.
 
 ## Collegata a

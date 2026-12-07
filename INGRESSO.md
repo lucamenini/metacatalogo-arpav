@@ -1,6 +1,6 @@
 # Metacatalogo dei dati ARPAV (Veneto) · ingresso
 
-Versione 0.1.1 sperimentale, 2026-12-07. Copre tre temi: **aria**, **acque di transizione** (con mare e lagune, solo le fonti
+Versione 0.1.2 sperimentale, 2026-12-07. Copre tre temi: **aria**, **acque di transizione** (con mare e lagune, solo le fonti
 via API) e **neve e valanghe**. Per gli altri temi non c'è ancora nulla: vale la regola 6.
 
 ## Che cosa è
@@ -27,6 +27,11 @@ si leggono sempre dalla fonte.
    dato di un altro tipo solo perché è l'unico trovato.
 7. Non riportare nomi di persone né di ditte, anche se compaiono nei file.
 8. Solo richieste GET senza credenziali, con parsimonia (una per volta, filtrate, mai scaricare tutto).
+
+## Se un indirizzo non risponde
+Gli stessi file sono a due basi: `https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/` e
+`https://lucamenini.github.io/metacatalogo-arpav/`. Se una dà un errore, un limite di richieste o un blocco, provare l'altra, senza aggirare i blocchi con altri mezzi.
+Se nessuna risponde, dirlo e non rispondere a memoria.
 
 ## Mappa dei file
 - Indici: [per tema](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/indici/per-tema.md) · [per luogo](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/indici/per-luogo.md) · [per tempo](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/indici/per-tempo.md) · [che cosa non c'è](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/indici/non-ce.md)

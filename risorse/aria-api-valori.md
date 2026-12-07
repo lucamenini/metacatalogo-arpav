@@ -34,7 +34,7 @@ verificato_il: 2026-12-04
 
 - Nei valori il nome della stazione può differire dall'elenco: Aps1 compare come «Viale Internato Ignoto» e Aps2 come «Via G. Carli»; legare i valori alla stazione con `codseqst`, non con il nome. [visto 2026-12-07]
 
-## Che cosa non dice
+- `MINIMO` e `MASSIMO` stanno attorno alla `MEDIA` dello stesso record (esempio: 17,6; 28,4; 35,6 µg/m3): sembrano minimo e massimo dei valori dentro l'ora, ma la fonte non lo dichiara. Non chiamare «massimo orario» il `MASSIMO` e non confrontarlo con la media oraria di altre ore. [visto 2026-12-07]
 Non dice se i valori sono validati, né da quando. Non contiene biossido di azoto, SO2, CO o benzene (per quelli: `aria-api-dispenser`). Non è una serie storica lunga.
 
 ## Collegata a
