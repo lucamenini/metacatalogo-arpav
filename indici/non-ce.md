@@ -1,6 +1,6 @@
 # Che cosa non c'è, e dove cercare
 
-Il dettaglio di ogni voce, con livello di verifica e data, è in [`../tabelle/assenze.csv`](../tabelle/assenze.csv).
+Il dettaglio di ogni voce, con livello di verifica e data, è in [`../tabelle/assenze.csv`](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/tabelle/assenze.csv).
 Una voce segnata `da-verificare` va letta come «non è stato trovato», non come «non esiste».
 
 ## Non pubblicato (come richiesto)

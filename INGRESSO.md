@@ -29,11 +29,11 @@ si leggono sempre dalla fonte.
 8. Solo richieste GET senza credenziali, con parsimonia (una per volta, filtrate, mai scaricare tutto).
 
 ## Mappa dei file
-- Indici: [per tema](indici/per-tema.md) · [per luogo](indici/per-luogo.md) · [per tempo](indici/per-tempo.md) · [che cosa non c'è](indici/non-ce.md)
-- Tabelle: [punti.csv](tabelle/punti.csv) (225 punti di misura) · [comuni.csv](tabelle/comuni.csv) (560 comuni) ·
-  [vocabolario.csv](tabelle/vocabolario.csv) · [aree.csv](tabelle/aree.csv) · [assenze.csv](tabelle/assenze.csv)
-- Schede: cartella [risorse/](risorse/) (9 schede)
-- [CHANGELOG.md](CHANGELOG.md)
+- Indici: [per tema](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/indici/per-tema.md) · [per luogo](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/indici/per-luogo.md) · [per tempo](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/indici/per-tempo.md) · [che cosa non c'è](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/indici/non-ce.md)
+- Tabelle: [punti.csv](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/tabelle/punti.csv) (225 punti di misura) · [comuni.csv](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/tabelle/comuni.csv) (560 comuni) ·
+  [vocabolario.csv](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/tabelle/vocabolario.csv) · [aree.csv](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/tabelle/aree.csv) · [assenze.csv](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/tabelle/assenze.csv)
+- Schede: cartella [risorse/](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/risorse) (9 schede)
+- [CHANGELOG.md](https://raw.githubusercontent.com/lucamenini/metacatalogo-arpav/main/CHANGELOG.md)
 
 ## Stato di verifica
 Quasi tutto è stato letto alla fonte il 2026-12-07; alcune voci riprendono verifiche del 2026-12-04. Ogni scheda riporta data e livello (`visto`, `catalogo`, `da-verificare`).
