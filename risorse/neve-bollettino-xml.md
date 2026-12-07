@@ -13,10 +13,8 @@ copertura_temporale: emissione e quattro giorni di scadenza (osservato: emesso i
 frequenza: non verificata (il 2026-12-07 l'ultima emissione risaliva al 2026-12-04)
 ritardo: non applicabile
 validazione: bollettino redatto da un previsore
-licenza: inventario: D005 dà CC BY 3.0, D013 (altro percorso) dà CC BY 4.0; il file non ha un campo di licenza: da verificare
+licenza: due percorsi dello stesso bollettino riportano CC BY 3.0 e CC BY 4.0; il file non ha un campo di licenza: da verificare
 citare_come: da-verificare
-inventario: D005; D013; D072 (vecchio percorso, non pubblicabile)
-pubblicabile: si
 verifica: visto
 verificato_il: 2026-12-07
 ---
@@ -34,6 +32,8 @@ verificato_il: 2026-12-07
 - Le icone sono immagini a indirizzi `www.arpa.veneto.it/neve_valanghe/images/...`, senza protocollo: sono immagini, non dati. [visto 2026-12-07]
 - Il file termina con il nome di una persona (il previsore): nel metacatalogo e nelle risposte non si riporta. [visto 2026-12-07]
 - Il bollettino può non essere aggiornato ogni giorno: controllare sempre `data_emissione` prima di dire «oggi». [visto 2026-12-07]
+
+- Le scadenze possono finire prima del giorno chiesto: il 2026-12-07 l'ultima era il 7 dicembre e per l'8 non c'era nulla. Per «domani» confrontare la scadenza con la data richiesta; se manca, dirlo, non usare il grado di un giorno scaduto. [visto 2026-12-07]
 
 ## Che cosa non dice
 Non dà il pericolo per valle o pendio, né dati di neve misurati. Non indica se l'emissione sia stagionale.

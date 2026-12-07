@@ -1,6 +1,6 @@
 # Metacatalogo dei dati ARPAV (Veneto) · ingresso
 
-Versione 0.1 sperimentale, 2026-12-07. Copre tre temi: **aria**, **acque di transizione** (con mare e lagune, solo le fonti
+Versione 0.1.1 sperimentale, 2026-12-07. Copre tre temi: **aria**, **acque di transizione** (con mare e lagune, solo le fonti
 via API) e **neve e valanghe**. Per gli altri temi non c'è ancora nulla: vale la regola 6.
 
 ## Che cosa è

@@ -15,8 +15,6 @@ ritardo: ultimo record circa un'ora prima della lettura (osservato)
 validazione: da-verificare
 licenza: nessuna dichiarazione specifica trovata nelle pagine lette (2026-12-04); note legali del sito: salvo diversa indicazione CC BY 4.0
 citare_come: da-verificare
-inventario: acqua_boe_stazioni_point; acqua_boe_dati
-pubblicabile: si (voci documentate dell'inventario)
 verifica: visto
 verificato_il: 2026-12-07
 ---
@@ -34,6 +32,9 @@ verificato_il: 2026-12-07
 - `geometria` è una stringa che contiene JSON, da decodificare una seconda volta; l'ordine è longitudine, latitudine. [visto 2026-12-07]
 - `DATA` non ha indicazione del fuso: non è verificato se sia ora locale. [visto 2026-12-07]
 - Una richiesta di `acqua_boe_dati` senza `cod_parametro` può restituire molti record: filtrare sempre per parametro. [da verificare]
+
+- Alle 12:39 (ora italiana) del 2026-12-07 l'ultima `DATA` era 13:00 per due boe di Scardovari e 10:00 per Scardovari S. Giulia: etichette orarie e ritardi cambiano da boa a boa; riportare la `DATA` letta di ciascuna. [visto 2026-12-07]
+- `MASSIMO` è risultato negativo (uguale a `MEDIA` cambiata di segno) nell'ultimo record letto di due boe: non usarlo senza controllo. [visto 2026-12-07]
 
 ## Che cosa non dice
 Non dice se i valori sono validati (significato di `VFLAGGCD` non noto) né quali soglie valgano per la pesca o per la vita dei pesci. Copre il delta del Po, non la laguna di Venezia.

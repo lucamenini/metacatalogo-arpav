@@ -5,7 +5,7 @@ tema: neve-valanghe
 grandezze: altezza-neve
 fonte: altro
 indirizzo: https://dati.ambienteveneto.it/stazioni.php?sens=LIVNEVE&json
-formato: JSON (disponibili anche CSV e XML secondo l'inventario)
+formato: JSON (CSV e XML indicati come disponibili, non riletti il 2026-12-07)
 copertura_spaziale: 39 stazioni (osservato il 2026-12-07)
 chiave_territorio: coordinate (nessun comune nel file)
 coordinate: gradi decimali (`latitudine`, `longitudine`), sistema non dichiarato
@@ -13,10 +13,8 @@ copertura_temporale: ultima ora
 frequenza: oraria (campo `inorario` = 1)
 ritardo: `aggiornamento` osservato circa mezz'ora dopo `orario_riferimento` (11:27 contro 11:00)
 validazione: da-verificare
-licenza: CC BY 4.0 (dall'inventario)
+licenza: CC BY 4.0 (da una verifica precedente, non ripetuta il 2026-12-07)
 citare_come: da-verificare
-inventario: D019
-pubblicabile: si
 verifica: visto
 verificato_il: 2026-12-07
 ---

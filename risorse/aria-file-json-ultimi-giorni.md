@@ -13,10 +13,8 @@ copertura_temporale: PM10: 7-8 giorni; ozono: 48 valori orari
 frequenza: il file è rigenerato (osservato il 2026-12-04); intervallo da verificare
 ritardo: da-verificare
 validazione: da-verificare
-licenza: CC BY 4.0 dichiarata nell'inventario; la pagina di origine nomina nella frase di licenza solo i file XML: da verificare per questi JSON
+licenza: CC BY 4.0 da una verifica precedente, non ripetuta; la pagina di origine nomina nella frase di licenza solo i file XML: da verificare per questi JSON
 citare_come: da-verificare
-inventario: D026; D027; D028
-pubblicabile: si
 verifica: visto
 verificato_il: 2026-12-07
 ---

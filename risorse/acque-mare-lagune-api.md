@@ -15,8 +15,6 @@ ritardo: da-verificare
 validazione: da-verificare
 licenza: nessuna dichiarazione specifica trovata nelle pagine lette (2026-12-04); note legali del sito: salvo diversa indicazione CC BY 4.0
 citare_come: da-verificare
-inventario: acqua_mare_lagune_dati_prelievo; acqua_mare_lagune_dati_prelievo/acqua_mare_lagune_punti_prelievo_point
-pubblicabile: si (voci documentate dell'inventario)
 verifica: visto
 verificato_il: 2026-12-07
 ---

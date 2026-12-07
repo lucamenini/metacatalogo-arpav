@@ -15,8 +15,6 @@ ritardo: non applicabile
 validazione: non applicabile (anagrafe)
 licenza: CC BY 4.0 (dichiarata nel file, campo `LICENZA`)
 citare_come: da-verificare
-inventario: D008
-pubblicabile: si
 verifica: visto
 verificato_il: 2026-12-07
 ---

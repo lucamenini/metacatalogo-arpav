@@ -15,8 +15,6 @@ ritardo: PM10 e PM2.5 si fermano all'ultima mezzanotte; O3 arriva all'ora corren
 validazione: da-verificare
 licenza: nessuna dichiarazione specifica trovata nelle pagine lette (2026-12-04); note legali del sito: salvo diversa indicazione CC BY 4.0
 citare_come: da-verificare
-inventario: aria_valori_orari; aria_valori_giornalieri; aria_tabella_cop
-pubblicabile: si (voci documentate dell'inventario)
 verifica: visto
 verificato_il: 2026-12-04
 ---
@@ -33,6 +31,8 @@ verificato_il: 2026-12-04
 - Nei record orari di PM2.5 il valore è uno solo per giorno, ripetuto in tutte le ore. [visto 2026-12-04]
 - Senza parametri `aria_valori_orari` restituisce migliaia di record (24288, 6,4 MB il 04/12) e compaiono nomi come `PM102` e `PM2.52`: non lanciare la richiesta senza filtri. [visto 2026-12-04]
 - `FLAG` vale 9 in tutti i record letti; il significato non è noto: non presentare i valori come «validati». [visto 2026-12-04]
+
+- Nei valori il nome della stazione può differire dall'elenco: Aps1 compare come «Viale Internato Ignoto» e Aps2 come «Via G. Carli»; legare i valori alla stazione con `codseqst`, non con il nome. [visto 2026-12-07]
 
 ## Che cosa non dice
 Non dice se i valori sono validati, né da quando. Non contiene biossido di azoto, SO2, CO o benzene (per quelli: `aria-api-dispenser`). Non è una serie storica lunga.

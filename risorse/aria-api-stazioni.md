@@ -15,8 +15,6 @@ ritardo: non applicabile
 validazione: non applicabile (anagrafe)
 licenza: nessuna dichiarazione specifica trovata nelle pagine lette (2026-12-04); note legali del sito: salvo diversa indicazione CC BY 4.0
 citare_come: da-verificare
-inventario: aria_elenco_stazioni/aria_elenco_stazioni_point; aria_elenco_stazioni
-pubblicabile: si (voci documentate dell'inventario)
 verifica: visto
 verificato_il: 2026-12-07
 ---
