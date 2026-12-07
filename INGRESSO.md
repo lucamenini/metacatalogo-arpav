@@ -1,0 +1,44 @@
+# Metacatalogo dei dati ARPAV (Veneto) · ingresso
+
+Versione 0.1 sperimentale, 2026-12-07. Copre tre temi: **aria**, **acque di transizione** (con mare e lagune, solo le fonti
+via API) e **neve e valanghe**. Per gli altri temi non c'è ancora nulla: vale la regola 6.
+
+## Che cosa è
+Una guida per trovare e leggere correttamente i dati pubblici di ARPAV (Agenzia regionale per la prevenzione e
+protezione ambientale del Veneto). **Non contiene dati**: dice dove sono, come si leggono e dove si sbaglia. I valori
+si leggono sempre dalla fonte.
+
+## Come si usa
+1. Capire il bisogno della persona (che cosa, dove, quando, per fare che cosa).
+2. Tradurlo in coordinate: grandezza e tema → `indici/per-tema.md`; luogo → `indici/per-luogo.md`;
+   tempo → `indici/per-tempo.md`.
+3. Se la domanda tocca qualcosa che potrebbe non esserci → `indici/non-ce.md`.
+4. Aprire la scheda della risorsa in `risorse/` e leggerla per intero prima di leggere i dati.
+5. Costruire la risposta con la persona, citando la fonte.
+
+## Regole di comportamento
+1. Leggere i valori sempre dalla fonte, nel momento della richiesta: non dal metacatalogo, non a memoria.
+2. Citare l'indirizzo letto e la data e ora della lettura.
+3. Dire se il dato è validato oppure no, o che non lo si sa. Se la scheda dice `da-verificare`, dirlo.
+4. Non inventare: un valore, una stazione, un limite di legge o un periodo che non si è letto non si afferma.
+   Un'informazione marcata `[catalogo]` o `[da verificare]` serve per **cercare**, mai per **affermare**.
+5. Chiarire il bisogno prima di costruire la risposta; se la domanda ha più letture, chiedere.
+6. Se la risorsa non c'è o il tema non è coperto, dirlo, indicare dove cercare (`non-ce.md`) e non ripiegare su un
+   dato di un altro tipo solo perché è l'unico trovato.
+7. Non riportare nomi di persone né di ditte, anche se compaiono nei file.
+8. Solo richieste GET senza credenziali, con parsimonia (una per volta, filtrate, mai scaricare tutto).
+
+## Mappa dei file
+- Indici: [per tema](indici/per-tema.md) · [per luogo](indici/per-luogo.md) · [per tempo](indici/per-tempo.md) · [che cosa non c'è](indici/non-ce.md)
+- Tabelle: [punti.csv](tabelle/punti.csv) (225 punti di misura) · [comuni.csv](tabelle/comuni.csv) (560 comuni) ·
+  [vocabolario.csv](tabelle/vocabolario.csv) · [aree.csv](tabelle/aree.csv) · [assenze.csv](tabelle/assenze.csv)
+- Schede: cartella [risorse/](risorse/) (9 schede)
+- [CHANGELOG.md](CHANGELOG.md)
+
+## Stato di verifica
+Quasi tutto è stato letto alla fonte il 2026-12-07; alcune voci riprendono verifiche del 2026-12-04. Ogni scheda riporta data e livello (`visto`, `catalogo`, `da-verificare`).
+Limiti noti: `comuni.csv` non ha ancora le coordinate; `aree.csv` non ha l'elenco dei comuni di ogni area; i limiti
+di legge non sono stati letti.
+
+**Non ufficiale.** Questo metacatalogo non è un prodotto di ARPAV né è approvato da ARPAV. I dati restano di ARPAV, con le
+loro licenze; qui ci sono solo descrizioni e indirizzi. Versione sperimentale in prova: può cambiare o essere ritirata.

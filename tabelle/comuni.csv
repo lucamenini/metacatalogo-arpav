@@ -1,0 +1,561 @@
+istat,nome,nome_norm,provincia,lat,lon,area_aria,area_previsionale,altre_aree,verifica,verificato_il
+025001,Agordo,agordo,BL,,,,,,visto,2026-12-07
+025003,Alleghe,alleghe,BL,,,,,,visto,2026-12-07
+025072,Alpago,alpago,BL,,,,,,visto,2026-12-07
+025004,Arsie',arsie,BL,,,,,,visto,2026-12-07
+025005,Auronzo di Cadore,auronzodicadore,BL,,,,,,visto,2026-12-07
+025006,Belluno,belluno,BL,,,,,,visto,2026-12-07
+025007,Borca di Cadore,borcadicadore,BL,,,,,,visto,2026-12-07
+025074,Borgo Valbelluna,borgovalbelluna,BL,,,,,,visto,2026-12-07
+025008,Calalzo di Cadore,calalzodicadore,BL,,,,,,visto,2026-12-07
+025023,Canale d'Agordo,canaledagordo,BL,,,,,,visto,2026-12-07
+025010,Cencenighe Agordino,cencenigheagordino,BL,,,,,,visto,2026-12-07
+025011,Cesiomaggiore,cesiomaggiore,BL,,,,,,visto,2026-12-07
+025012,Chies d'Alpago,chiesdalpago,BL,,,,,,visto,2026-12-07
+025013,Cibiana di Cadore,cibianadicadore,BL,,,,,,visto,2026-12-07
+025014,Colle Santa Lucia,collesantalucia,BL,,,,,,visto,2026-12-07
+025015,Comelico Superiore,comelicosuperiore,BL,,,,,,visto,2026-12-07
+025016,Cortina d'Ampezzo,cortinadampezzo,BL,,,,,,visto,2026-12-07
+025017,Danta di Cadore,dantadicadore,BL,,,,,,visto,2026-12-07
+025018,Domegge di Cadore,domeggedicadore,BL,,,,,,visto,2026-12-07
+025019,Falcade,falcade,BL,,,,,,visto,2026-12-07
+025021,Feltre,feltre,BL,,,,,,visto,2026-12-07
+025022,Fonzaso,fonzaso,BL,,,,,,visto,2026-12-07
+025025,Gosaldo,gosaldo,BL,,,,,,visto,2026-12-07
+025027,La Valle Agordina,lavalleagordina,BL,,,,,,visto,2026-12-07
+025026,Lamon,lamon,BL,,,,,,visto,2026-12-07
+025029,Limana,limana,BL,,,,,,visto,2026-12-07
+025030,Livinallongo del Col di Lana,livinallongodelcoldilana,BL,,,,,,visto,2026-12-07
+025071,Longarone,longarone,BL,,,,,,visto,2026-12-07
+025032,Lorenzago di Cadore,lorenzagodicadore,BL,,,,,,visto,2026-12-07
+025033,Lozzo di Cadore,lozzodicadore,BL,,,,,,visto,2026-12-07
+025035,Ospitale di Cadore,ospitaledicadore,BL,,,,,,visto,2026-12-07
+025036,Pedavena,pedavena,BL,,,,,,visto,2026-12-07
+025037,Perarolo di Cadore,perarolodicadore,BL,,,,,,visto,2026-12-07
+025039,Pieve di Cadore,pievedicadore,BL,,,,,,visto,2026-12-07
+025040,Ponte nelle Alpi,pontenellealpi,BL,,,,,,visto,2026-12-07
+025043,Rivamonte Agordino,rivamonteagordino,BL,,,,,,visto,2026-12-07
+025044,Rocca Pietore,roccapietore,BL,,,,,,visto,2026-12-07
+025045,San Gregorio nelle Alpi,sangregorionellealpi,BL,,,,,,visto,2026-12-07
+025046,San Nicolo' di Comelico,sannicolodicomelico,BL,,,,,,visto,2026-12-07
+025047,San Pietro di Cadore,sanpietrodicadore,BL,,,,,,visto,2026-12-07
+025049,San Tomaso Agordino,santomasoagordino,BL,,,,,,visto,2026-12-07
+025051,San Vito di Cadore,sanvitodicadore,BL,,,,,,visto,2026-12-07
+025048,Santa Giustina,santagiustina,BL,,,,,,visto,2026-12-07
+025050,Santo Stefano di Cadore,santostefanodicadore,BL,,,,,,visto,2026-12-07
+025053,Sedico,sedico,BL,,,,,,visto,2026-12-07
+025054,Selva di Cadore,selvadicadore,BL,,,,,,visto,2026-12-07
+025055,Seren del Grappa,serendelgrappa,BL,,,,,,visto,2026-12-07
+025075,Setteville,setteville,BL,,,,,,visto,2026-12-07
+025056,Sospirolo,sospirolo,BL,,,,,,visto,2026-12-07
+025057,Soverzene,soverzene,BL,,,,,,visto,2026-12-07
+025058,Sovramonte,sovramonte,BL,,,,,,visto,2026-12-07
+025059,Taibon Agordino,taibonagordino,BL,,,,,,visto,2026-12-07
+025060,Tambre,tambre,BL,,,,,,visto,2026-12-07
+025073,Val di Zoldo,valdizoldo,BL,,,,,,visto,2026-12-07
+025062,Vallada Agordina,valladaagordina,BL,,,,,,visto,2026-12-07
+025063,Valle di Cadore,valledicadore,BL,,,,,,visto,2026-12-07
+025065,Vigo di Cadore,vigodicadore,BL,,,,,,visto,2026-12-07
+025066,Vodo Cadore,vodocadore,BL,,,,,,visto,2026-12-07
+025067,Voltago Agordino,voltagoagordino,BL,,,,,,visto,2026-12-07
+025069,Zoppe' di Cadore,zoppedicadore,BL,,,,,,visto,2026-12-07
+028001,Abano Terme,abanoterme,PD,,,,,,visto,2026-12-07
+028002,Agna,agna,PD,,,,,,visto,2026-12-07
+028003,Albignasego,albignasego,PD,,,,,,visto,2026-12-07
+028004,Anguillara Veneta,anguillaraveneta,PD,,,,,,visto,2026-12-07
+028005,Arqua' Petrarca,arquapetrarca,PD,,,,,,visto,2026-12-07
+028006,Arre,arre,PD,,,,,,visto,2026-12-07
+028007,Arzergrande,arzergrande,PD,,,,,,visto,2026-12-07
+028008,Bagnoli di Sopra,bagnolidisopra,PD,,,,,,visto,2026-12-07
+028009,Baone,baone,PD,,,,,,visto,2026-12-07
+028010,Barbona,barbona,PD,,,,,,visto,2026-12-07
+028011,Battaglia Terme,battagliaterme,PD,,,,,,visto,2026-12-07
+028012,Boara Pisani,boarapisani,PD,,,,,,visto,2026-12-07
+028107,Borgo Veneto,borgoveneto,PD,,,,,,visto,2026-12-07
+028013,Borgoricco,borgoricco,PD,,,,,,visto,2026-12-07
+028014,Bovolenta,bovolenta,PD,,,,,,visto,2026-12-07
+028015,Brugine,brugine,PD,,,,,,visto,2026-12-07
+028016,Cadoneghe,cadoneghe,PD,,,,,,visto,2026-12-07
+028020,Campo San Martino,camposanmartino,PD,,,,,,visto,2026-12-07
+028017,Campodarsego,campodarsego,PD,,,,,,visto,2026-12-07
+028018,Campodoro,campodoro,PD,,,,,,visto,2026-12-07
+028019,Camposampiero,camposampiero,PD,,,,,,visto,2026-12-07
+028021,Candiana,candiana,PD,,,,,,visto,2026-12-07
+028023,Carmignano di Brenta,carmignanodibrenta,PD,,,,,,visto,2026-12-07
+028026,Cartura,cartura,PD,,,,,,visto,2026-12-07
+028027,Casale di Scodosia,casalediscodosia,PD,,,,,,visto,2026-12-07
+028028,Casalserugo,casalserugo,PD,,,,,,visto,2026-12-07
+028029,Castelbaldo,castelbaldo,PD,,,,,,visto,2026-12-07
+028030,Cervarese Santa Croce,cervaresesantacroce,PD,,,,,,visto,2026-12-07
+028031,Cinto Euganeo,cintoeuganeo,PD,,,,,,visto,2026-12-07
+028032,Cittadella,cittadella,PD,,,,,,visto,2026-12-07
+028033,Codevigo,codevigo,PD,,,,,,visto,2026-12-07
+028034,Conselve,conselve,PD,,,,,,visto,2026-12-07
+028035,Correzzola,correzzola,PD,,,,,,visto,2026-12-07
+028036,Curtarolo,curtarolo,PD,,,,,,visto,2026-12-07
+028106,Due Carrare,duecarrare,PD,,,,,,visto,2026-12-07
+028037,Este,este,PD,,,,,,visto,2026-12-07
+028038,Fontaniva,fontaniva,PD,,,,,,visto,2026-12-07
+028039,Galliera Veneta,gallieraveneta,PD,,,,,,visto,2026-12-07
+028040,Galzignano Terme,galzignanoterme,PD,,,,,,visto,2026-12-07
+028041,Gazzo,gazzo,PD,,,,,,visto,2026-12-07
+028042,Grantorto,grantorto,PD,,,,,,visto,2026-12-07
+028043,Granze,granze,PD,,,,,,visto,2026-12-07
+028044,Legnaro,legnaro,PD,,,,,,visto,2026-12-07
+028045,Limena,limena,PD,,,,,,visto,2026-12-07
+028046,Loreggia,loreggia,PD,,,,,,visto,2026-12-07
+028047,Lozzo Atestino,lozzoatestino,PD,,,,,,visto,2026-12-07
+028048,Masera' di Padova,maseradipadova,PD,,,,,,visto,2026-12-07
+028049,Masi,masi,PD,,,,,,visto,2026-12-07
+028050,Massanzago,massanzago,PD,,,,,,visto,2026-12-07
+028052,Megliadino San Vitale,megliadinosanvitale,PD,,,,,,visto,2026-12-07
+028053,Merlara,merlara,PD,,,,,,visto,2026-12-07
+028054,Mestrino,mestrino,PD,,,,,,visto,2026-12-07
+028055,Monselice,monselice,PD,,,,,,visto,2026-12-07
+028056,Montagnana,montagnana,PD,,,,,,visto,2026-12-07
+028057,Montegrotto Terme,montegrottoterme,PD,,,,,,visto,2026-12-07
+028058,Noventa Padovana,noventapadovana,PD,,,,,,visto,2026-12-07
+028059,Ospedaletto Euganeo,ospedalettoeuganeo,PD,,,,,,visto,2026-12-07
+028060,Padova,padova,PD,,,,,,visto,2026-12-07
+028061,Pernumia,pernumia,PD,,,,,,visto,2026-12-07
+028062,Piacenza d'Adige,piacenzadadige,PD,,,,,,visto,2026-12-07
+028063,Piazzola sul Brenta,piazzolasulbrenta,PD,,,,,,visto,2026-12-07
+028064,Piombino Dese,piombinodese,PD,,,,,,visto,2026-12-07
+028065,Piove di Sacco,piovedisacco,PD,,,,,,visto,2026-12-07
+028066,Polverara,polverara,PD,,,,,,visto,2026-12-07
+028067,Ponso,ponso,PD,,,,,,visto,2026-12-07
+028069,Ponte San Nicolo',pontesannicolo,PD,,,,,,visto,2026-12-07
+028068,Pontelongo,pontelongo,PD,,,,,,visto,2026-12-07
+028070,Pozzonovo,pozzonovo,PD,,,,,,visto,2026-12-07
+028071,Rovolon,rovolon,PD,,,,,,visto,2026-12-07
+028072,Rubano,rubano,PD,,,,,,visto,2026-12-07
+028073,Saccolongo,saccolongo,PD,,,,,,visto,2026-12-07
+028075,San Giorgio delle Pertiche,sangiorgiodellepertiche,PD,,,,,,visto,2026-12-07
+028076,San Giorgio in Bosco,sangiorgioinbosco,PD,,,,,,visto,2026-12-07
+028077,San Martino di Lupari,sanmartinodilupari,PD,,,,,,visto,2026-12-07
+028079,San Pietro Viminario,sanpietroviminario,PD,,,,,,visto,2026-12-07
+028078,San Pietro in Gu',sanpietroingu,PD,,,,,,visto,2026-12-07
+028082,Sant'Angelo di Piove di Sacco,santangelodipiovedisacco,PD,,,,,,visto,2026-12-07
+028083,Sant'Elena,santelena,PD,,,,,,visto,2026-12-07
+028084,Sant'Urbano,santurbano,PD,,,,,,visto,2026-12-07
+028108,Santa Caterina d'Este,santacaterinadeste,PD,,,,,,visto,2026-12-07
+028080,Santa Giustina in Colle,santagiustinaincolle,PD,,,,,,visto,2026-12-07
+028085,Saonara,saonara,PD,,,,,,visto,2026-12-07
+028086,Selvazzano Dentro,selvazzanodentro,PD,,,,,,visto,2026-12-07
+028087,Solesino,solesino,PD,,,,,,visto,2026-12-07
+028088,Stanghella,stanghella,PD,,,,,,visto,2026-12-07
+028089,Teolo,teolo,PD,,,,,,visto,2026-12-07
+028090,Terrassa Padovana,terrassapadovana,PD,,,,,,visto,2026-12-07
+028091,Tombolo,tombolo,PD,,,,,,visto,2026-12-07
+028092,Torreglia,torreglia,PD,,,,,,visto,2026-12-07
+028093,Trebaseleghe,trebaseleghe,PD,,,,,,visto,2026-12-07
+028094,Tribano,tribano,PD,,,,,,visto,2026-12-07
+028095,Urbana,urbana,PD,,,,,,visto,2026-12-07
+028096,Veggiano,veggiano,PD,,,,,,visto,2026-12-07
+028097,Vescovana,vescovana,PD,,,,,,visto,2026-12-07
+028099,Vigodarzere,vigodarzere,PD,,,,,,visto,2026-12-07
+028100,Vigonza,vigonza,PD,,,,,,visto,2026-12-07
+028102,Villa Estense,villaestense,PD,,,,,,visto,2026-12-07
+028101,Villa del Conte,villadelconte,PD,,,,,,visto,2026-12-07
+028103,Villafranca Padovana,villafrancapadovana,PD,,,,,,visto,2026-12-07
+028104,Villanova di Camposampiero,villanovadicamposampiero,PD,,,,,,visto,2026-12-07
+028105,Vo',vo,PD,,,,,,visto,2026-12-07
+029001,Adria,adria,RO,,,,,,visto,2026-12-07
+029002,Ariano nel Polesine,arianonelpolesine,RO,,,,,,visto,2026-12-07
+029003,Arqua' Polesine,arquapolesine,RO,,,,,,visto,2026-12-07
+029004,Badia Polesine,badiapolesine,RO,,,,,,visto,2026-12-07
+029005,Bagnolo di Po,bagnolodipo,RO,,,,,,visto,2026-12-07
+029006,Bergantino,bergantino,RO,,,,,,visto,2026-12-07
+029007,Bosaro,bosaro,RO,,,,,,visto,2026-12-07
+029008,Calto,calto,RO,,,,,,visto,2026-12-07
+029009,Canaro,canaro,RO,,,,,,visto,2026-12-07
+029010,Canda,canda,RO,,,,,,visto,2026-12-07
+029011,Castelguglielmo,castelguglielmo,RO,,,,,,visto,2026-12-07
+029012,Castelmassa,castelmassa,RO,,,,,,visto,2026-12-07
+029013,Castelnovo Bariano,castelnovobariano,RO,,,,,,visto,2026-12-07
+029014,Ceneselli,ceneselli,RO,,,,,,visto,2026-12-07
+029015,Ceregnano,ceregnano,RO,,,,,,visto,2026-12-07
+029017,Corbola,corbola,RO,,,,,,visto,2026-12-07
+029018,Costa di Rovigo,costadirovigo,RO,,,,,,visto,2026-12-07
+029019,Crespino,crespino,RO,,,,,,visto,2026-12-07
+029021,Ficarolo,ficarolo,RO,,,,,,visto,2026-12-07
+029022,Fiesso Umbertiano,fiessoumbertiano,RO,,,,,,visto,2026-12-07
+029023,Frassinelle Polesine,frassinellepolesine,RO,,,,,,visto,2026-12-07
+029024,Fratta Polesine,frattapolesine,RO,,,,,,visto,2026-12-07
+029025,Gaiba,gaiba,RO,,,,,,visto,2026-12-07
+029026,Gavello,gavello,RO,,,,,,visto,2026-12-07
+029027,Giacciano con Baruchella,giaccianoconbaruchella,RO,,,,,,visto,2026-12-07
+029028,Guarda Veneta,guardaveneta,RO,,,,,,visto,2026-12-07
+029029,Lendinara,lendinara,RO,,,,,,visto,2026-12-07
+029030,Loreo,loreo,RO,,,,,,visto,2026-12-07
+029031,Lusia,lusia,RO,,,,,,visto,2026-12-07
+029032,Melara,melara,RO,,,,,,visto,2026-12-07
+029033,Occhiobello,occhiobello,RO,,,,,,visto,2026-12-07
+029034,Papozze,papozze,RO,,,,,,visto,2026-12-07
+029035,Pettorazza Grimani,pettorazzagrimani,RO,,,,,,visto,2026-12-07
+029036,Pincara,pincara,RO,,,,,,visto,2026-12-07
+029037,Polesella,polesella,RO,,,,,,visto,2026-12-07
+029038,Pontecchio Polesine,pontecchiopolesine,RO,,,,,,visto,2026-12-07
+029039,Porto Tolle,portotolle,RO,,,,,,visto,2026-12-07
+029052,Porto Viro,portoviro,RO,,,,,,visto,2026-12-07
+029040,Rosolina,rosolina,RO,,,,,,visto,2026-12-07
+029041,Rovigo,rovigo,RO,,,,,,visto,2026-12-07
+029042,Salara,salara,RO,,,,,,visto,2026-12-07
+029043,San Bellino,sanbellino,RO,,,,,,visto,2026-12-07
+029044,San Martino di Venezze,sanmartinodivenezze,RO,,,,,,visto,2026-12-07
+029045,Stienta,stienta,RO,,,,,,visto,2026-12-07
+029046,Taglio di Po,tagliodipo,RO,,,,,,visto,2026-12-07
+029047,Trecenta,trecenta,RO,,,,,,visto,2026-12-07
+029048,Villadose,villadose,RO,,,,,,visto,2026-12-07
+029049,Villamarzana,villamarzana,RO,,,,,,visto,2026-12-07
+029051,Villanova Marchesana,villanovamarchesana,RO,,,,,,visto,2026-12-07
+029050,Villanova del Ghebbo,villanovadelghebbo,RO,,,,,,visto,2026-12-07
+026001,Altivole,altivole,TV,,,,,,visto,2026-12-07
+026002,Arcade,arcade,TV,,,,,,visto,2026-12-07
+026003,Asolo,asolo,TV,,,,,,visto,2026-12-07
+026004,Borso del Grappa,borsodelgrappa,TV,,,,,,visto,2026-12-07
+026005,Breda di Piave,bredadipiave,TV,,,,,,visto,2026-12-07
+026006,Caerano di San Marco,caeranodisanmarco,TV,,,,,,visto,2026-12-07
+026007,Cappella Maggiore,cappellamaggiore,TV,,,,,,visto,2026-12-07
+026008,Carbonera,carbonera,TV,,,,,,visto,2026-12-07
+026009,Casale sul Sile,casalesulsile,TV,,,,,,visto,2026-12-07
+026010,Casier,casier,TV,,,,,,visto,2026-12-07
+026011,Castelcucco,castelcucco,TV,,,,,,visto,2026-12-07
+026012,Castelfranco Veneto,castelfrancoveneto,TV,,,,,,visto,2026-12-07
+026013,Castello di Godego,castellodigodego,TV,,,,,,visto,2026-12-07
+026014,Cavaso del Tomba,cavasodeltomba,TV,,,,,,visto,2026-12-07
+026015,Cessalto,cessalto,TV,,,,,,visto,2026-12-07
+026016,Chiarano,chiarano,TV,,,,,,visto,2026-12-07
+026017,Cimadolmo,cimadolmo,TV,,,,,,visto,2026-12-07
+026018,Cison di Valmarino,cisondivalmarino,TV,,,,,,visto,2026-12-07
+026019,Codogne',codogne,TV,,,,,,visto,2026-12-07
+026020,Colle Umberto,colleumberto,TV,,,,,,visto,2026-12-07
+026021,Conegliano,conegliano,TV,,,,,,visto,2026-12-07
+026022,Cordignano,cordignano,TV,,,,,,visto,2026-12-07
+026023,Cornuda,cornuda,TV,,,,,,visto,2026-12-07
+026025,Crocetta del Montello,crocettadelmontello,TV,,,,,,visto,2026-12-07
+026026,Farra di Soligo,farradisoligo,TV,,,,,,visto,2026-12-07
+026027,Follina,follina,TV,,,,,,visto,2026-12-07
+026028,Fontanelle,fontanelle,TV,,,,,,visto,2026-12-07
+026029,Fonte,fonte,TV,,,,,,visto,2026-12-07
+026030,Fregona,fregona,TV,,,,,,visto,2026-12-07
+026031,Gaiarine,gaiarine,TV,,,,,,visto,2026-12-07
+026032,Giavera del Montello,giaveradelmontello,TV,,,,,,visto,2026-12-07
+026033,Godega di Sant'Urbano,godegadisanturbano,TV,,,,,,visto,2026-12-07
+026034,Gorgo al Monticano,gorgoalmonticano,TV,,,,,,visto,2026-12-07
+026035,Istrana,istrana,TV,,,,,,visto,2026-12-07
+026036,Loria,loria,TV,,,,,,visto,2026-12-07
+026037,Mansue',mansue,TV,,,,,,visto,2026-12-07
+026038,Mareno di Piave,marenodipiave,TV,,,,,,visto,2026-12-07
+026039,Maser,maser,TV,,,,,,visto,2026-12-07
+026040,Maserada sul Piave,maseradasulpiave,TV,,,,,,visto,2026-12-07
+026041,Meduna di Livenza,medunadilivenza,TV,,,,,,visto,2026-12-07
+026042,Miane,miane,TV,,,,,,visto,2026-12-07
+026043,Mogliano Veneto,moglianoveneto,TV,,,,,,visto,2026-12-07
+026044,Monastier di Treviso,monastierditreviso,TV,,,,,,visto,2026-12-07
+026045,Monfumo,monfumo,TV,,,,,,visto,2026-12-07
+026046,Montebelluna,montebelluna,TV,,,,,,visto,2026-12-07
+026047,Morgano,morgano,TV,,,,,,visto,2026-12-07
+026048,Moriago della Battaglia,moriagodellabattaglia,TV,,,,,,visto,2026-12-07
+026049,Motta di Livenza,mottadilivenza,TV,,,,,,visto,2026-12-07
+026050,Nervesa della Battaglia,nervesadellabattaglia,TV,,,,,,visto,2026-12-07
+026051,Oderzo,oderzo,TV,,,,,,visto,2026-12-07
+026052,Ormelle,ormelle,TV,,,,,,visto,2026-12-07
+026053,Orsago,orsago,TV,,,,,,visto,2026-12-07
+026055,Paese,paese,TV,,,,,,visto,2026-12-07
+026056,Pederobba,pederobba,TV,,,,,,visto,2026-12-07
+026096,Pieve del Grappa,pievedelgrappa,TV,,,,,,visto,2026-12-07
+026057,Pieve di Soligo,pievedisoligo,TV,,,,,,visto,2026-12-07
+026058,Ponte di Piave,pontedipiave,TV,,,,,,visto,2026-12-07
+026059,Ponzano Veneto,ponzanoveneto,TV,,,,,,visto,2026-12-07
+026060,Portobuffol?,portobuffol,TV,,,,,,visto,2026-12-07
+026061,Possagno,possagno,TV,,,,,,visto,2026-12-07
+026062,Povegliano,povegliano,TV,,,,,,visto,2026-12-07
+026063,Preganziol,preganziol,TV,,,,,,visto,2026-12-07
+026064,Quinto di Treviso,quintoditreviso,TV,,,,,,visto,2026-12-07
+026065,Refrontolo,refrontolo,TV,,,,,,visto,2026-12-07
+026066,Resana,resana,TV,,,,,,visto,2026-12-07
+026067,Revine Lago,revinelago,TV,,,,,,visto,2026-12-07
+026068,Riese Pio X,riesepiox,TV,,,,,,visto,2026-12-07
+026069,Roncade,roncade,TV,,,,,,visto,2026-12-07
+026070,Salgareda,salgareda,TV,,,,,,visto,2026-12-07
+026071,San Biagio di Callalta,sanbiagiodicallalta,TV,,,,,,visto,2026-12-07
+026072,San Fior,sanfior,TV,,,,,,visto,2026-12-07
+026073,San Pietro di Feletto,sanpietrodifeletto,TV,,,,,,visto,2026-12-07
+026074,San Polo di Piave,sanpolodipiave,TV,,,,,,visto,2026-12-07
+026076,San Vendemiano,sanvendemiano,TV,,,,,,visto,2026-12-07
+026077,San Zenone degli Ezzelini,sanzenonedegliezzelini,TV,,,,,,visto,2026-12-07
+026075,Santa Lucia di Piave,santaluciadipiave,TV,,,,,,visto,2026-12-07
+026078,Sarmede,sarmede,TV,,,,,,visto,2026-12-07
+026079,Segusino,segusino,TV,,,,,,visto,2026-12-07
+026080,Sernaglia della Battaglia,sernagliadellabattaglia,TV,,,,,,visto,2026-12-07
+026081,Silea,silea,TV,,,,,,visto,2026-12-07
+026082,Spresiano,spresiano,TV,,,,,,visto,2026-12-07
+026083,Susegana,susegana,TV,,,,,,visto,2026-12-07
+026084,Tarzo,tarzo,TV,,,,,,visto,2026-12-07
+026085,Trevignano,trevignano,TV,,,,,,visto,2026-12-07
+026086,Treviso,treviso,TV,,,,,,visto,2026-12-07
+026087,Valdobbiadene,valdobbiadene,TV,,,,,,visto,2026-12-07
+026088,Vazzola,vazzola,TV,,,,,,visto,2026-12-07
+026089,Vedelago,vedelago,TV,,,,,,visto,2026-12-07
+026090,Vidor,vidor,TV,,,,,,visto,2026-12-07
+026091,Villorba,villorba,TV,,,,,,visto,2026-12-07
+026092,Vittorio Veneto,vittorioveneto,TV,,,,,,visto,2026-12-07
+026093,Volpago del Montello,volpagodelmontello,TV,,,,,,visto,2026-12-07
+026094,Zenson di Piave,zensondipiave,TV,,,,,,visto,2026-12-07
+026095,Zero Branco,zerobranco,TV,,,,,,visto,2026-12-07
+027001,Annone Veneto,annoneveneto,VE,,,,,,visto,2026-12-07
+027002,Campagna Lupia,campagnalupia,VE,,,,,,visto,2026-12-07
+027003,Campolongo Maggiore,campolongomaggiore,VE,,,,,,visto,2026-12-07
+027004,Camponogara,camponogara,VE,,,,,,visto,2026-12-07
+027005,Caorle,caorle,VE,,,,,,visto,2026-12-07
+027044,Cavallino-Treporti,cavallinotreporti,VE,,,,,,visto,2026-12-07
+027006,Cavarzere,cavarzere,VE,,,,,,visto,2026-12-07
+027007,Ceggia,ceggia,VE,,,,,,visto,2026-12-07
+027008,Chioggia,chioggia,VE,,,,,,visto,2026-12-07
+027009,Cinto Caomaggiore,cintocaomaggiore,VE,,,,,,visto,2026-12-07
+027010,Cona,cona,VE,,,,,,visto,2026-12-07
+027011,Concordia Sagittaria,concordiasagittaria,VE,,,,,,visto,2026-12-07
+027012,Dolo,dolo,VE,,,,,,visto,2026-12-07
+027013,Eraclea,eraclea,VE,,,,,,visto,2026-12-07
+027014,Fiesso d'Artico,fiessodartico,VE,,,,,,visto,2026-12-07
+027015,Fossalta di Piave,fossaltadipiave,VE,,,,,,visto,2026-12-07
+027016,Fossalta di Portogruaro,fossaltadiportogruaro,VE,,,,,,visto,2026-12-07
+027017,Fosso',fosso,VE,,,,,,visto,2026-12-07
+027018,Gruaro,gruaro,VE,,,,,,visto,2026-12-07
+027019,Jesolo,jesolo,VE,,,,,,visto,2026-12-07
+027020,Marcon,marcon,VE,,,,,,visto,2026-12-07
+027021,Martellago,martellago,VE,,,,,,visto,2026-12-07
+027022,Meolo,meolo,VE,,,,,,visto,2026-12-07
+027023,Mira,mira,VE,,,,,,visto,2026-12-07
+027024,Mirano,mirano,VE,,,,,,visto,2026-12-07
+027025,Musile di Piave,musiledipiave,VE,,,,,,visto,2026-12-07
+027026,Noale,noale,VE,,,,,,visto,2026-12-07
+027027,Noventa di Piave,noventadipiave,VE,,,,,,visto,2026-12-07
+027028,Pianiga,pianiga,VE,,,,,,visto,2026-12-07
+027029,Portogruaro,portogruaro,VE,,,,,,visto,2026-12-07
+027030,Pramaggiore,pramaggiore,VE,,,,,,visto,2026-12-07
+027031,Quarto d'Altino,quartodaltino,VE,,,,,,visto,2026-12-07
+027032,Salzano,salzano,VE,,,,,,visto,2026-12-07
+027033,San Dona' di Piave,sandonadipiave,VE,,,,,,visto,2026-12-07
+027034,San Michele al Tagliamento,sanmichelealtagliamento,VE,,,,,,visto,2026-12-07
+027036,San Stino di Livenza,sanstinodilivenza,VE,,,,,,visto,2026-12-07
+027035,Santa Maria di Sala,santamariadisala,VE,,,,,,visto,2026-12-07
+027037,Scorze',scorze,VE,,,,,,visto,2026-12-07
+027038,Spinea,spinea,VE,,,,,,visto,2026-12-07
+027039,Stra,stra,VE,,,,,,visto,2026-12-07
+027040,Teglio Veneto,teglioveneto,VE,,,,,,visto,2026-12-07
+027041,Torre di Mosto,torredimosto,VE,,,,,,visto,2026-12-07
+027042,VENEZIA,venezia,VE,,,,,,visto,2026-12-07
+027043,Vigonovo,vigonovo,VE,,,,,,visto,2026-12-07
+024001,Agugliaro,agugliaro,VI,,,,,,visto,2026-12-07
+024002,Albettone,albettone,VI,,,,,,visto,2026-12-07
+024003,Alonte,alonte,VI,,,,,,visto,2026-12-07
+024004,Altavilla Vicentina,altavillavicentina,VI,,,,,,visto,2026-12-07
+024005,Altissimo,altissimo,VI,,,,,,visto,2026-12-07
+024006,Arcugnano,arcugnano,VI,,,,,,visto,2026-12-07
+024007,Arsiero,arsiero,VI,,,,,,visto,2026-12-07
+024008,Arzignano,arzignano,VI,,,,,,visto,2026-12-07
+024009,Asiago,asiago,VI,,,,,,visto,2026-12-07
+024010,Asigliano Veneto,asiglianoveneto,VI,,,,,,visto,2026-12-07
+024124,Barbarano Mossano,barbaranomossano,VI,,,,,,visto,2026-12-07
+024012,Bassano del Grappa,bassanodelgrappa,VI,,,,,,visto,2026-12-07
+024013,Bolzano Vicentino,bolzanovicentino,VI,,,,,,visto,2026-12-07
+024014,Breganze,breganze,VI,,,,,,visto,2026-12-07
+024015,Brendola,brendola,VI,,,,,,visto,2026-12-07
+024016,Bressanvido,bressanvido,VI,,,,,,visto,2026-12-07
+024017,Brogliano,brogliano,VI,,,,,,visto,2026-12-07
+024018,Caldogno,caldogno,VI,,,,,,visto,2026-12-07
+024019,Caltrano,caltrano,VI,,,,,,visto,2026-12-07
+024020,Calvene,calvene,VI,,,,,,visto,2026-12-07
+024021,Camisano Vicentino,camisanovicentino,VI,,,,,,visto,2026-12-07
+024022,Campiglia dei Berici,campigliadeiberici,VI,,,,,,visto,2026-12-07
+024024,Carre',carre,VI,,,,,,visto,2026-12-07
+024025,Cartigliano,cartigliano,VI,,,,,,visto,2026-12-07
+024026,Cassola,cassola,VI,,,,,,visto,2026-12-07
+024027,Castegnero,castegnero,VI,,,,,,visto,2026-12-07
+024028,Castelgomberto,castelgomberto,VI,,,,,,visto,2026-12-07
+024029,Chiampo,chiampo,VI,,,,,,visto,2026-12-07
+024030,Chiuppano,chiuppano,VI,,,,,,visto,2026-12-07
+024032,Cogollo del Cengio,cogollodelcengio,VI,,,,,,visto,2026-12-07
+024126,Colceresa,colceresa,VI,,,,,,visto,2026-12-07
+024034,Cornedo Vicentino,cornedovicentino,VI,,,,,,visto,2026-12-07
+024035,Costabissara,costabissara,VI,,,,,,visto,2026-12-07
+024036,Creazzo,creazzo,VI,,,,,,visto,2026-12-07
+024037,Crespadoro,crespadoro,VI,,,,,,visto,2026-12-07
+024038,Dueville,dueville,VI,,,,,,visto,2026-12-07
+024039,Enego,enego,VI,,,,,,visto,2026-12-07
+024040,Fara Vicentino,faravicentino,VI,,,,,,visto,2026-12-07
+024041,Foza,foza,VI,,,,,,visto,2026-12-07
+024042,Gallio,gallio,VI,,,,,,visto,2026-12-07
+024043,Gambellara,gambellara,VI,,,,,,visto,2026-12-07
+024046,Grisignano di Zocco,grisignanodizocco,VI,,,,,,visto,2026-12-07
+024047,Grumolo delle Abbadesse,grumolodelleabbadesse,VI,,,,,,visto,2026-12-07
+024048,Isola Vicentina,isolavicentina,VI,,,,,,visto,2026-12-07
+024049,Laghi,laghi,VI,,,,,,visto,2026-12-07
+024050,Lastebasse,lastebasse,VI,,,,,,visto,2026-12-07
+024051,Longare,longare,VI,,,,,,visto,2026-12-07
+024052,Lonigo,lonigo,VI,,,,,,visto,2026-12-07
+024053,Lugo di Vicenza,lugodivicenza,VI,,,,,,visto,2026-12-07
+024127,Lusiana Conco,lusianaconco,VI,,,,,,visto,2026-12-07
+024055,Malo,malo,VI,,,,,,visto,2026-12-07
+024056,Marano Vicentino,maranovicentino,VI,,,,,,visto,2026-12-07
+024057,Marostica,marostica,VI,,,,,,visto,2026-12-07
+024063,Monte di Malo,montedimalo,VI,,,,,,visto,2026-12-07
+024060,Montebello Vicentino,montebellovicentino,VI,,,,,,visto,2026-12-07
+024061,Montecchio Maggiore,montecchiomaggiore,VI,,,,,,visto,2026-12-07
+024062,Montecchio Precalcino,montecchioprecalcino,VI,,,,,,visto,2026-12-07
+024064,Montegalda,montegalda,VI,,,,,,visto,2026-12-07
+024065,Montegaldella,montegaldella,VI,,,,,,visto,2026-12-07
+024066,Monteviale,monteviale,VI,,,,,,visto,2026-12-07
+024067,Monticello Conte Otto,monticelloconteotto,VI,,,,,,visto,2026-12-07
+024068,Montorso Vicentino,montorsovicentino,VI,,,,,,visto,2026-12-07
+024070,Mussolente,mussolente,VI,,,,,,visto,2026-12-07
+024071,Nanto,nanto,VI,,,,,,visto,2026-12-07
+024072,Nogarole Vicentino,nogarolevicentino,VI,,,,,,visto,2026-12-07
+024073,Nove,nove,VI,,,,,,visto,2026-12-07
+024074,Noventa Vicentina,noventavicentina,VI,,,,,,visto,2026-12-07
+024075,Orgiano,orgiano,VI,,,,,,visto,2026-12-07
+024076,Pedemonte,pedemonte,VI,,,,,,visto,2026-12-07
+024077,Pianezze,pianezze,VI,,,,,,visto,2026-12-07
+024078,Piovene Rocchette,piovenerocchette,VI,,,,,,visto,2026-12-07
+024079,Pojana Maggiore,pojanamaggiore,VI,,,,,,visto,2026-12-07
+024080,Posina,posina,VI,,,,,,visto,2026-12-07
+024081,Pove del Grappa,povedelgrappa,VI,,,,,,visto,2026-12-07
+024082,Pozzoleone,pozzoleone,VI,,,,,,visto,2026-12-07
+024083,Quinto Vicentino,quintovicentino,VI,,,,,,visto,2026-12-07
+024084,Recoaro Terme,recoaroterme,VI,,,,,,visto,2026-12-07
+024085,Roana,roana,VI,,,,,,visto,2026-12-07
+024086,Romano d'Ezzelino,romanodezzelino,VI,,,,,,visto,2026-12-07
+024087,Rosa',rosa,VI,,,,,,visto,2026-12-07
+024088,Rossano Veneto,rossanoveneto,VI,,,,,,visto,2026-12-07
+024089,Rotzo,rotzo,VI,,,,,,visto,2026-12-07
+024090,Salcedo,salcedo,VI,,,,,,visto,2026-12-07
+024094,San Pietro Mussolino,sanpietromussolino,VI,,,,,,visto,2026-12-07
+024096,San Vito di Leguzzano,sanvitodileguzzano,VI,,,,,,visto,2026-12-07
+024091,Sandrigo,sandrigo,VI,,,,,,visto,2026-12-07
+024095,Santorso,santorso,VI,,,,,,visto,2026-12-07
+024097,Sarcedo,sarcedo,VI,,,,,,visto,2026-12-07
+024098,Sarego,sarego,VI,,,,,,visto,2026-12-07
+024099,Schiavon,schiavon,VI,,,,,,visto,2026-12-07
+024100,Schio,schio,VI,,,,,,visto,2026-12-07
+024101,Solagna,solagna,VI,,,,,,visto,2026-12-07
+024102,Sossano,sossano,VI,,,,,,visto,2026-12-07
+024128,Sovizzo,sovizzo,VI,,,,,,visto,2026-12-07
+024104,Tezze sul Brenta,tezzesulbrenta,VI,,,,,,visto,2026-12-07
+024105,Thiene,thiene,VI,,,,,,visto,2026-12-07
+024106,Tonezza del Cimone,tonezzadelcimone,VI,,,,,,visto,2026-12-07
+024107,Torrebelvicino,torrebelvicino,VI,,,,,,visto,2026-12-07
+024108,Torri di Quartesolo,torridiquartesolo,VI,,,,,,visto,2026-12-07
+024110,Trissino,trissino,VI,,,,,,visto,2026-12-07
+024123,Val Liona,valliona,VI,,,,,,visto,2026-12-07
+024125,Valbrenta,valbrenta,VI,,,,,,visto,2026-12-07
+024111,Valdagno,valdagno,VI,,,,,,visto,2026-12-07
+024112,Valdastico,valdastico,VI,,,,,,visto,2026-12-07
+024113,Valli del Pasubio,vallidelpasubio,VI,,,,,,visto,2026-12-07
+024115,Velo d'Astico,velodastico,VI,,,,,,visto,2026-12-07
+024116,Vicenza,vicenza,VI,,,,,,visto,2026-12-07
+024117,Villaga,villaga,VI,,,,,,visto,2026-12-07
+024118,Villaverla,villaverla,VI,,,,,,visto,2026-12-07
+024119,Zane',zane,VI,,,,,,visto,2026-12-07
+024120,Zermeghedo,zermeghedo,VI,,,,,,visto,2026-12-07
+024121,Zovencedo,zovencedo,VI,,,,,,visto,2026-12-07
+024122,Zugliano,zugliano,VI,,,,,,visto,2026-12-07
+023001,Affi,affi,VR,,,,,,visto,2026-12-07
+023002,Albaredo d'Adige,albaredodadige,VR,,,,,,visto,2026-12-07
+023003,Angiari,angiari,VR,,,,,,visto,2026-12-07
+023004,Arcole,arcole,VR,,,,,,visto,2026-12-07
+023005,Badia Calavena,badiacalavena,VR,,,,,,visto,2026-12-07
+023006,Bardolino,bardolino,VR,,,,,,visto,2026-12-07
+023007,Belfiore,belfiore,VR,,,,,,visto,2026-12-07
+023008,Bevilacqua,bevilacqua,VR,,,,,,visto,2026-12-07
+023009,Bonavigo,bonavigo,VR,,,,,,visto,2026-12-07
+023010,Boschi Sant'Anna,boschisantanna,VR,,,,,,visto,2026-12-07
+023011,Bosco Chiesanuova,boscochiesanuova,VR,,,,,,visto,2026-12-07
+023012,Bovolone,bovolone,VR,,,,,,visto,2026-12-07
+023013,Brentino Belluno,brentinobelluno,VR,,,,,,visto,2026-12-07
+023014,Brenzone sul Garda,brenzonesulgarda,VR,,,,,,visto,2026-12-07
+023015,Bussolengo,bussolengo,VR,,,,,,visto,2026-12-07
+023016,Buttapietra,buttapietra,VR,,,,,,visto,2026-12-07
+023017,Caldiero,caldiero,VR,,,,,,visto,2026-12-07
+023018,Caprino Veronese,caprinoveronese,VR,,,,,,visto,2026-12-07
+023019,Casaleone,casaleone,VR,,,,,,visto,2026-12-07
+023020,Castagnaro,castagnaro,VR,,,,,,visto,2026-12-07
+023021,Castel d'Azzano,casteldazzano,VR,,,,,,visto,2026-12-07
+023022,Castelnuovo del Garda,castelnuovodelgarda,VR,,,,,,visto,2026-12-07
+023023,Cavaion Veronese,cavaionveronese,VR,,,,,,visto,2026-12-07
+023024,Cazzano di Tramigna,cazzanoditramigna,VR,,,,,,visto,2026-12-07
+023025,Cerea,cerea,VR,,,,,,visto,2026-12-07
+023026,Cerro Veronese,cerroveronese,VR,,,,,,visto,2026-12-07
+023027,Cologna Veneta,colognaveneta,VR,,,,,,visto,2026-12-07
+023028,Colognola ai Colli,colognolaaicolli,VR,,,,,,visto,2026-12-07
+023029,Concamarise,concamarise,VR,,,,,,visto,2026-12-07
+023030,Costermano sul Garda,costermanosulgarda,VR,,,,,,visto,2026-12-07
+023031,Dolce',dolce,VR,,,,,,visto,2026-12-07
+023032,Erbe',erbe,VR,,,,,,visto,2026-12-07
+023033,Erbezzo,erbezzo,VR,,,,,,visto,2026-12-07
+023034,Ferrara di Monte Baldo,ferraradimontebaldo,VR,,,,,,visto,2026-12-07
+023035,Fumane,fumane,VR,,,,,,visto,2026-12-07
+023036,Garda,garda,VR,,,,,,visto,2026-12-07
+023037,Gazzo Veronese,gazzoveronese,VR,,,,,,visto,2026-12-07
+023038,Grezzana,grezzana,VR,,,,,,visto,2026-12-07
+023039,Illasi,illasi,VR,,,,,,visto,2026-12-07
+023041,Isola Rizza,isolarizza,VR,,,,,,visto,2026-12-07
+023040,Isola della Scala,isoladellascala,VR,,,,,,visto,2026-12-07
+023042,Lavagno,lavagno,VR,,,,,,visto,2026-12-07
+023043,Lazise,lazise,VR,,,,,,visto,2026-12-07
+023044,Legnago,legnago,VR,,,,,,visto,2026-12-07
+023045,Malcesine,malcesine,VR,,,,,,visto,2026-12-07
+023046,Marano di Valpolicella,maranodivalpolicella,VR,,,,,,visto,2026-12-07
+023047,Mezzane di Sotto,mezzanedisotto,VR,,,,,,visto,2026-12-07
+023048,Minerbe,minerbe,VR,,,,,,visto,2026-12-07
+023049,Montecchia di Crosara,montecchiadicrosara,VR,,,,,,visto,2026-12-07
+023050,Monteforte d'Alpone,montefortedalpone,VR,,,,,,visto,2026-12-07
+023051,Mozzecane,mozzecane,VR,,,,,,visto,2026-12-07
+023052,Negrar,negrar,VR,,,,,,visto,2026-12-07
+023053,Nogara,nogara,VR,,,,,,visto,2026-12-07
+023054,Nogarole Rocca,nogarolerocca,VR,,,,,,visto,2026-12-07
+023055,Oppeano,oppeano,VR,,,,,,visto,2026-12-07
+023056,Palu',palu,VR,,,,,,visto,2026-12-07
+023057,Pastrengo,pastrengo,VR,,,,,,visto,2026-12-07
+023058,Pescantina,pescantina,VR,,,,,,visto,2026-12-07
+023059,Peschiera del Garda,peschieradelgarda,VR,,,,,,visto,2026-12-07
+023060,Povegliano Veronese,poveglianoveronese,VR,,,,,,visto,2026-12-07
+023061,Pressana,pressana,VR,,,,,,visto,2026-12-07
+023062,Rivoli Veronese,rivoliveronese,VR,,,,,,visto,2026-12-07
+023063,Ronca',ronca,VR,,,,,,visto,2026-12-07
+023064,Ronco all'Adige,roncoalladige,VR,,,,,,visto,2026-12-07
+023065,Roverchiara,roverchiara,VR,,,,,,visto,2026-12-07
+023067,Rovere' Veronese,rovereveronese,VR,,,,,,visto,2026-12-07
+023066,Roveredo di Gua',roveredodigua,VR,,,,,,visto,2026-12-07
+023068,Salizzole,salizzole,VR,,,,,,visto,2026-12-07
+023069,San Bonifacio,sanbonifacio,VR,,,,,,visto,2026-12-07
+023070,San Giovanni Ilarione,sangiovanniilarione,VR,,,,,,visto,2026-12-07
+023071,San Giovanni Lupatoto,sangiovannilupatoto,VR,,,,,,visto,2026-12-07
+023073,San Martino Buon Albergo,sanmartinobuonalbergo,VR,,,,,,visto,2026-12-07
+023074,San Mauro di Saline,sanmaurodisaline,VR,,,,,,visto,2026-12-07
+023075,San Pietro di Morubio,sanpietrodimorubio,VR,,,,,,visto,2026-12-07
+023076,San Pietro in Cariano,sanpietroincariano,VR,,,,,,visto,2026-12-07
+023079,San Zeno di Montagna,sanzenodimontagna,VR,,,,,,visto,2026-12-07
+023072,Sanguinetto,sanguinetto,VR,,,,,,visto,2026-12-07
+023077,Sant'Ambrogio di Valpolicella,santambrogiodivalpolicella,VR,,,,,,visto,2026-12-07
+023078,Sant'Anna d'Alfaedo,santannadalfaedo,VR,,,,,,visto,2026-12-07
+023080,Selva di Progno,selvadiprogno,VR,,,,,,visto,2026-12-07
+023081,Soave,soave,VR,,,,,,visto,2026-12-07
+023082,Sommacampagna,sommacampagna,VR,,,,,,visto,2026-12-07
+023083,Sona,sona,VR,,,,,,visto,2026-12-07
+023084,Sorga',sorga,VR,,,,,,visto,2026-12-07
+023085,Terrazzo,terrazzo,VR,,,,,,visto,2026-12-07
+023086,Torri del Benaco,torridelbenaco,VR,,,,,,visto,2026-12-07
+023087,Tregnago,tregnago,VR,,,,,,visto,2026-12-07
+023088,Trevenzuolo,trevenzuolo,VR,,,,,,visto,2026-12-07
+023089,Valeggio sul Mincio,valeggiosulmincio,VR,,,,,,visto,2026-12-07
+023090,Velo Veronese,veloveronese,VR,,,,,,visto,2026-12-07
+023091,Verona,verona,VR,,,,,,visto,2026-12-07
+023092,Veronella,veronella,VR,,,,,,visto,2026-12-07
+023093,Vestenanova,vestenanova,VR,,,,,,visto,2026-12-07
+023094,Vigasio,vigasio,VR,,,,,,visto,2026-12-07
+023095,Villa Bartolomea,villabartolomea,VR,,,,,,visto,2026-12-07
+023096,Villafranca di Verona,villafrancadiverona,VR,,,,,,visto,2026-12-07
+023097,Zevio,zevio,VR,,,,,,visto,2026-12-07
+023098,Zimella,zimella,VR,,,,,,visto,2026-12-07

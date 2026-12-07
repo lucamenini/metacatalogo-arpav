@@ -1,0 +1,13 @@
+area_tipo,area_id,nome,comuni,risorsa,verifica,verificato_il
+zona-aria,IT0517,Agglomerato VE,,aria-api-stazioni,catalogo,2026-12-07
+zona-aria,IT0518,Agglomerato TV,,aria-api-stazioni,catalogo,2026-12-07
+zona-aria,IT0519,Agglomerato PD,,aria-api-stazioni,catalogo,2026-12-07
+zona-aria,IT0520,Agglomerato VI,,aria-api-stazioni,catalogo,2026-12-07
+zona-aria,IT0521,Agglomerato VR,,aria-api-stazioni,catalogo,2026-12-07
+zona-aria,IT0522,Pianura,,aria-api-stazioni,catalogo,2026-12-07
+zona-aria,IT0523,Zona Costiera e Colli,,aria-api-stazioni,catalogo,2026-12-07
+zona-aria,IT0524,Zona Pedemontana,,aria-api-stazioni,catalogo,2026-12-07
+zona-aria,IT0525,Prealpi e Alpi,,aria-api-stazioni,catalogo,2026-12-07
+zona-aria,IT0526,Fondovalle,,aria-api-stazioni,catalogo,2026-12-07
+bollettino-neve,DOLOMITI,Dolomiti,,neve-bollettino-xml,catalogo,2026-12-07
+bollettino-neve,PREALPI,Prealpi,,neve-bollettino-xml,catalogo,2026-12-07

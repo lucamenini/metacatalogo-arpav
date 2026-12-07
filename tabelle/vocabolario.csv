@@ -1,0 +1,15 @@
+grandezza_id,nome_tecnico,tema,parole_comuni,unita,risorse,norma,norma_verificata_il,verifica
+pm10,PM10 (particolato con diametro inferiore a 10 µm),aria,smog;polveri sottili;polveri;aria cattiva;PM 10,µg/m3,aria-api-valori;aria-file-json-ultimi-giorni;aria-api-dispenser,D.Lgs. 155/2010 e successive modifiche: non letto in questa sessione,,da-verificare
+pm2_5,"PM2.5 (particolato con diametro inferiore a 2,5 µm)",aria,polveri fini;particolato fine;PM 2.5,µg/m3,aria-api-valori;aria-api-dispenser,D.Lgs. 155/2010 e successive modifiche: non letto in questa sessione,,da-verificare
+o3,Ozono,aria,ozono;smog estivo;O3,µg/m3 293K,aria-api-valori;aria-file-json-ultimi-giorni,D.Lgs. 155/2010 e successive modifiche: non letto in questa sessione,,da-verificare
+no2,Biossido di azoto,aria,ossidi di azoto;gas di scarico;NO2,µg/m3 293K,aria-api-dispenser,D.Lgs. 155/2010 e successive modifiche: non letto in questa sessione,,da-verificare
+nox,Ossidi di azoto (indicatore dell'elenco stazioni; quali composti precisamente da verificare),aria,ossidi di azoto;NOx,,aria-api-stazioni,,,da-verificare
+so2,Biossido di zolfo,aria,anidride solforosa;SO2,µg/m3 293K,aria-api-dispenser,D.Lgs. 155/2010 e successive modifiche: non letto in questa sessione,,da-verificare
+co,Monossido di carbonio,aria,CO;gas di scarico,mg/m3 293K,aria-api-dispenser,D.Lgs. 155/2010 e successive modifiche: non letto in questa sessione,,da-verificare
+c6h6,Benzene,aria,benzene;BTEX,,aria-api-stazioni,D.Lgs. 155/2010 e successive modifiche: non letto in questa sessione,,da-verificare
+ossigeno-disciolto,Ossigeno disciolto,acque-transizione,ossigeno nell'acqua;ossigeno in laguna;moria di pesci;anossia;ipossia,mg/l (boe); % (campionamenti: parametro «Ossigeno disciolto %»),acque-transizione-boe-api;acque-mare-lagune-api,,,visto
+clorofilla-a,Clorofilla «a»,acque-transizione,alghe;fioritura algale;clorofilla,µg/l,acque-mare-lagune-api,,,visto
+salinita,Salinità,acque-transizione,sale nell'acqua;salinità,unità non verificata,acque-mare-lagune-api,,,visto
+temperatura-acqua,Temperatura dell'acqua,acque-transizione,temperatura del mare;temperatura della laguna,,acque-mare-lagune-api,,,visto
+altezza-neve,Altezza della neve al suolo,neve-valanghe,quanta neve c'è;neve al suolo;innevamento;HS,unità non dichiarata nel file (da verificare),neve-altezza-stazioni-json,,,visto
+pericolo-valanghe,Grado di pericolo valanghe (scala a 5 gradi),neve-valanghe,rischio valanghe;pericolo valanghe;grado di pericolo;bollettino valanghe,grado 1-5 (nel testo del bollettino),neve-bollettino-xml,scala europea del pericolo valanghe: non verificata in questa sessione,,da-verificare
