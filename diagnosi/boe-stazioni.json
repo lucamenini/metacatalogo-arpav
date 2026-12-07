@@ -1,0 +1,110 @@
+{
+ "success": true,
+ "data": [
+  {
+   "codseqst": 500031867,
+   "nome": "BARBAMARCO",
+   "geometria": "{\"type\":\"Point\",\"coordinates\":[12.44388126,45.003913965]}",
+   "statcd": 40885,
+   "attiva": "s",
+   "note": null,
+   "latitudine": "N 45° 00' 14\"",
+   "longitudine": "E 12° 26' 38\""
+  },
+  {
+   "codseqst": 500036100,
+   "nome": "SCARDOVARI S. GIULIA",
+   "geometria": "{\"type\":\"Point\",\"coordinates\":[12.418332979,44.838332963]}",
+   "statcd": 40891,
+   "attiva": "s",
+   "note": null,
+   "latitudine": "N 44° 50' 18''",
+   "longitudine": "E 12° 25' 06''"
+  },
+  {
+   "codseqst": 500031868,
+   "nome": "CANARIN",
+   "geometria": "{\"type\":\"Point\",\"coordinates\":[12.49416051,44.929192282]}",
+   "statcd": 40886,
+   "attiva": "s",
+   "note": null,
+   "latitudine": "N 44° 55' 45\"",
+   "longitudine": "E 12° 29' 39\""
+  },
+  {
+   "codseqst": 500036099,
+   "nome": "CALERI",
+   "geometria": "{\"type\":\"Point\",\"coordinates\":[12.320833398,45.076666642]}",
+   "statcd": 40890,
+   "attiva": "s",
+   "note": null,
+   "latitudine": "N 45°04'36''",
+   "longitudine": "E 12°19'15''"
+  },
+  {
+   "codseqst": 500031865,
+   "nome": "MARINETTA",
+   "geometria": "{\"type\":\"Point\",\"coordinates\":[12.363463383,45.059829859]}",
+   "statcd": 40883,
+   "attiva": "s",
+   "note": null,
+   "latitudine": "N 45° 03' 35,3\"",
+   "longitudine": "E 12° 21' 48,5\""
+  },
+  {
+   "codseqst": 500031866,
+   "nome": "VALLONA",
+   "geometria": "{\"type\":\"Point\",\"coordinates\":[12.387491829,45.025302395]}",
+   "statcd": 40884,
+   "attiva": "s",
+   "note": null,
+   "latitudine": "N 45° 01' 31\"",
+   "longitudine": "E 12° 23' 15\""
+  },
+  {
+   "codseqst": 500031871,
+   "nome": "SCARDOVARI INTERNO",
+   "geometria": "{\"type\":\"Point\",\"coordinates\":[12.438605352,44.892247481]}",
+   "statcd": 40889,
+   "attiva": "s",
+   "note": null,
+   "latitudine": "N 44° 50' 39\"",
+   "longitudine": "E 12° 26' 39\""
+  },
+  {
+   "codseqst": 500031869,
+   "nome": "BASSON",
+   "geometria": "{\"type\":\"Point\",\"coordinates\":[12.518327068,44.940581335]}",
+   "statcd": 40887,
+   "attiva": "s",
+   "note": null,
+   "latitudine": "N 44° 56' 26\"",
+   "longitudine": "E 12° 31' 06\""
+  },
+  {
+   "codseqst": 500031870,
+   "nome": "SCARDOVARI MARE",
+   "geometria": "{\"type\":\"Point\",\"coordinates\":[12.444161727,44.844191969]}",
+   "statcd": 40888,
+   "attiva": "s",
+   "note": null,
+   "latitudine": "N 44° 53' 32\"",
+   "longitudine": "E 12° 26' 19\""
+  }
+ ],
+ "meta": {
+  "total": 9,
+  "filters": [
+   [
+    "attiva",
+    "codseqst"
+   ],
+   [
+    "attiva"
+   ],
+   [
+    "codseqst"
+   ]
+  ]
+ }
+}
