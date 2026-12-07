@@ -1,5 +1,8 @@
 # Registro delle modifiche
 
+## 2026-12-07 · v0.1.4
+Nell'ingresso, il collegamento al lettore va scritto come testo cliccabile, non in un blocco di codice (prova con due assistenti).
+
 ## 2026-12-07 · v0.1.3
 Aggiunti il lettore (prototipo, `lettore.html`) e la sezione dell'ingresso «Se non puoi aprire la fonte».
 
